@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Erreur</title>
+
+<style>
+body {
+    margin: 0;
+    background: #f0f0f0;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+#error {
+    width: 430px;
+    border: 1px solid #9b9b9b;
+    background: #ffffff;
+    position: fixed;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 12px rgba(0,0,0,0.4);
+}
+
+#title {
+    background: #0057d8;
+    color: white;
+    padding: 6px 10px;
+    font-size: 13px;
+}
+
+#content {
+    padding: 18px;
+    font-size: 14px;
+    color: #000;
+}
+
+button {
+    margin-top: 15px;
+    float: right;
+    padding: 5px 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="error">
+    <div id="title">Erreur Windows</div>
+    <div id="content">
+        Une activité inhabituelle a été détectée.<br><br>
+        Code erreur : <b>0x80004005</b><br><br>
+        Veuillez ne pas fermer cette fenêtre.
+        <br><br>
+        <button onclick="document.body.innerHTML=''">OK</button>
+    </div>
+</div>
+
+</body>
+</html>
+
